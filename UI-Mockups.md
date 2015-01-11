@@ -1,1 +1,1 @@
-[[https://raw.githubusercontent.com/wannabeCitizen/projectsystem/master/design/mockup_photos/home_screen.JPG | height = 300px]]
+[[img/home_screen.JPG | height = 300px]]

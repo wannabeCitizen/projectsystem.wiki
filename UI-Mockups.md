@@ -1,1 +1,3 @@
-[[img/home_screen.JPG | height = 300px]]
+[[img/home_screen.JPG]]
+
+[[img/project_view.JPG]]
